@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+Personal-Portfolio-Website
+*.log
+.env
+.env.local
